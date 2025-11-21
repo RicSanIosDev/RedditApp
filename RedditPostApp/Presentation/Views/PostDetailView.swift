@@ -34,7 +34,7 @@ struct PostDetailView: View {
                         .foregroundColor(.gray)
                 }
                 .accessibilityElement(children: .combine)
-                accessibilityLabel("Posted in subreddit \(viewModel.post.subreddit) by user \(viewModel.post.author)")
+                .accessibilityLabel("Posted in subreddit \(viewModel.post.subreddit) by user \(viewModel.post.author)")
 
                 if viewModel.post.isThumbnailAvailable, let url = URL(string: viewModel.post.thumbnail) {
                     WebImage(url: url) { image in

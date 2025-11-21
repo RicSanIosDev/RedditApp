@@ -58,7 +58,7 @@ struct PostRow: View {
                         .foregroundColor(.gray)
                 }
                 .accessibilityElement(children: .combine)
-                accessibilityLabel("Posted in subreddit \(post.subreddit) by user \(post.author)")
+                .accessibilityLabel("Posted in subreddit \(post.subreddit) by user \(post.author)")
 
                 HStack {
                     Image(systemName: "bubble.left.and.bubble.right.fill")
